@@ -1,6 +1,6 @@
-[Start learning Bootstrap now](https://www.w3schools.com/bootstrap/bootstrap_get_started.asp)
-Bootstrap Get Started
-Bootstrap Grids
+[Start learning Bootstrap now](https://www.w3schools.com/bootstrap/bootstrap_get_started.asp)\n
+Bootstrap Get Started\n
+Bootstrap Grids\n
 Bootstrap Text/Typography
 Bootstrap Tables
 Bootstrap Images
@@ -15,3 +15,4 @@ Bootstrap Progress Bars
 Bootstrap Pagination
 Bootstrap Pager
 Bootstrap List Groups
+Bootstrap Panels
